@@ -2,19 +2,12 @@
 
 A simple and interactive **Color Picker** built using **HTML, CSS, and JavaScript**. This project allows users to choose colors using a color input and instantly preview the selected color on the webpage.
 
----
+
 
 ## 🚀 Live Demo
+(https://amazing-mandazi-859dec.netlify.app/)
 
-> Add your live project link here after deployment.
 
-Example:
-
-```
-https://your-username.github.io/color_picker/
-```
-
----
 
 ## 📌 Features
 
@@ -78,17 +71,7 @@ Simply open the `index.html` file in your browser.
 
 ---
 
-## 📸 Screenshot
 
-Add a screenshot of your project here.
-
-Example:
-
-```
-screenshots/color-picker.png
-```
-
----
 
 ## 🔮 Future Improvements
 
